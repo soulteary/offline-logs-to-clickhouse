@@ -1,9 +1,7 @@
-version: "2"
-
 services:
 
   converter:
-    image: soulteary/lognormalizer-with-datapatcher:2.0.6
+    build: ./datepatcher
     container_name: lognormalizer
     command: tail -f /etc/hostname
     environment:

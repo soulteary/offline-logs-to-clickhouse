@@ -1,7 +1,7 @@
 # README
 
 ```bash
-docker pull soulteary/lognormalizer:2.0.6
+docker build -t lognormalizer:local .
 ```
 
 - config example ref:

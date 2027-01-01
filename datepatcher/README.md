@@ -1,5 +1,5 @@
 # README
 
 ```bash
-docker pull soulteary/lognormalizer-with-datapatcher:2.0.6
+docker build -t datepatcher:local .
 ```
